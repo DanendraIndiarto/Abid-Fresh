@@ -1423,6 +1423,178 @@ input {
     color: var(--text-muted);
 }
 
+/* Google Maps Reviews Section */
+.reviews-section {
+    background: var(--bg-canvas);
+}
+
+.reviews-header-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+    margin-bottom: 36px;
+}
+
+.reviews-score-block {
+    max-width: 620px;
+}
+
+.reviews-score-block h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.9rem, 3.2vw, 2.45rem);
+    line-height: 1.2;
+    color: var(--green-950);
+    margin-bottom: 10px;
+}
+
+.reviews-score-block p {
+    color: var(--text-secondary);
+    font-size: 0.98rem;
+}
+
+.reviews-rating-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 20px;
+    padding: 16px 24px;
+    box-shadow: var(--shadow-sm);
+}
+
+.rating-big {
+    font-family: var(--font-display);
+    font-size: 2.35rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--green-950);
+}
+
+.rating-stars,
+.review-stars {
+    color: var(--gold-500);
+    letter-spacing: 2px;
+    font-size: 1.15rem;
+    line-height: 1.1;
+}
+
+.reviews-rating-pill span {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 32px;
+}
+
+.review-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: var(--shadow-xs);
+    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.review-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(22, 101, 52, 0.22);
+    box-shadow: var(--shadow-md);
+}
+
+.review-card-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.reviewer-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 0.9rem;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.reviewer-avatar.av-rose {
+    background: linear-gradient(135deg, #e11d48, #be123c);
+}
+
+.reviewer-avatar.av-green {
+    background: linear-gradient(135deg, var(--green-700), var(--green-900));
+}
+
+.reviewer-avatar.av-dark {
+    background: linear-gradient(135deg, #334155, #0f172a);
+}
+
+.review-card-top strong {
+    display: block;
+    font-size: 0.98rem;
+    color: var(--green-950);
+    line-height: 1.25;
+}
+
+.review-card-top span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.review-stars-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.review-stars-row small {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--green-800);
+}
+
+.review-subratings {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.review-subratings span {
+    background: var(--bg-tinted);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-pill);
+    padding: 4px 10px;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}
+
+.review-subratings strong {
+    color: var(--green-900);
+}
+
+.review-source {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+}
+
+.reviews-cta {
+    text-align: center;
+}
+
 /* Contact & Location Section */
 .contact-section {
     background: var(--bg-surface);
@@ -1873,6 +2045,10 @@ a.contact-card:hover {
 
     .video-grid,
     .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews-grid {
         grid-template-columns: 1fr;
     }
 
